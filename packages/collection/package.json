@@ -1,0 +1,17 @@
+{
+	"name": "@iconoma/collection",
+	"version": "1.0.0",
+	"description": "Official style collections for Iconoma.",
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"scripts": {
+		"build": "tsup src/index.ts --format cjs,esm --dts"
+	},
+	"dependencies": {
+		"@iconoma/core": "*"
+	},
+	"devDependencies": {
+		"tsup": "^8.0.2",
+		"typescript": "^5.2.2"
+	}
+}

@@ -1,0 +1,13 @@
+{
+  "name": "iconoma",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@iconoma/web",
+    "build": "npm run build --workspaces",
+    "build:packages": "npm run build --workspace=@iconoma/core --workspace=@iconoma/collection"
+  }
+}
