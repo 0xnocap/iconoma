@@ -6,7 +6,7 @@
 	"author": "0xnocap",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/0xnocap/iconoma",
+		"url": "git+https://github.com/0xnocap/iconoma.git",
 		"directory": "packages/core"
 	},
 	"keywords": [

@@ -20,7 +20,7 @@ Perfect for user avatars, wallet identicons, placeholder images, or anywhere you
 ## Install
 
 ```bash
-npm install @iconoma-icons/core @iconoma-icons/collection
+npm install iconoma-icons
 ```
 
 ## Quick Start
@@ -28,9 +28,7 @@ npm install @iconoma-icons/core @iconoma-icons/collection
 Two choices: **pick a style**, **pick a palette**. That's it.
 
 ```js
-import { createIcon } from '@iconoma-icons/core';
-import { pixel } from '@iconoma-icons/collection';
-import { palettes } from '@iconoma-icons/collection';
+import { createIcon, pixel, palettes } from 'iconoma-icons';
 
 const icon = createIcon(pixel, {
   seed: 'user@example.com',
@@ -56,9 +54,7 @@ Use any unique identifier as the seed — user ID, email, username. Every user a
 
 ```jsx
 // React component
-import { createIcon } from '@iconoma-icons/core';
-import { pixelated } from '@iconoma-icons/collection';
-import { palettes } from '@iconoma-icons/collection';
+import { createIcon, pixelated, palettes } from 'iconoma-icons';
 
 function UserAvatar({ userId, size = 48 }) {
   const icon = createIcon(pixelated, {
@@ -82,9 +78,7 @@ function UserAvatar({ userId, size = 48 }) {
 Every wallet address gets a unique, deterministic icon. Users can recognize their wallets visually.
 
 ```js
-import { createIcon } from '@iconoma-icons/core';
-import { mosaic } from '@iconoma-icons/collection';
-import { palettes } from '@iconoma-icons/collection';
+import { createIcon, mosaic, palettes } from 'iconoma-icons';
 
 function getWalletIcon(address) {
   return createIcon(mosaic, {
@@ -133,9 +127,7 @@ function ChatRoom({ messages }) {
 
 ```js
 import fs from 'fs';
-import { createIcon } from '@iconoma-icons/core';
-import { waves } from '@iconoma-icons/collection';
-import { palettes } from '@iconoma-icons/collection';
+import { createIcon, waves, palettes } from 'iconoma-icons';
 
 // Generate and save to file
 const icon = createIcon(waves, {
@@ -151,7 +143,7 @@ fs.writeFileSync('banner.svg', icon.toString());
 
 ## Styles
 
-8 built-in styles. Import the one you want from `@iconoma-icons/collection`.
+8 built-in styles. Import the one you want from `iconoma-icons`.
 
 <table>
   <tr>
@@ -172,7 +164,7 @@ fs.writeFileSync('banner.svg', icon.toString());
 import {
   pixel, pixelated, mondrian, gradient,
   mosaic, waves, polycon, inkblot
-} from '@iconoma-icons/collection';
+} from 'iconoma-icons';
 ```
 
 ---
@@ -182,7 +174,7 @@ import {
 8 built-in palettes. Each is an array of 5 hex color strings.
 
 ```js
-import { palettes } from '@iconoma-icons/collection';
+import { palettes } from 'iconoma-icons';
 
 // Use any palette
 createIcon(pixel, { seed: 'demo', colors: palettes.ocean });
@@ -305,6 +297,7 @@ See the [`@iconoma-icons/core` README](./packages/core/README.md) for how to wri
 
 | Package | Description |
 |---------|-------------|
+| [`iconoma-icons`](https://www.npmjs.com/package/iconoma-icons) | Unified package — everything in one install |
 | [`@iconoma-icons/core`](./packages/core) | Engine — `createIcon()`, `SeededRandom`, types |
 | [`@iconoma-icons/collection`](./packages/collection) | 8 styles + 8 color palettes |
 
