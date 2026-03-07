@@ -1,14 +1,51 @@
 {
-	"name": "@iconoma/collection",
+	"name": "@iconoma-icons/collection",
 	"version": "1.0.0",
-	"description": "Official style collections for Iconoma.",
+	"description": "Official style collections for Iconoma — 8 deterministic SVG icon styles.",
+	"license": "MIT",
+	"author": "0xnocap",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/0xnocap/iconoma",
+		"directory": "packages/collection"
+	},
+	"keywords": [
+		"icon",
+		"svg",
+		"avatar",
+		"deterministic",
+		"identicon",
+		"pixel",
+		"mosaic",
+		"waves",
+		"gradient"
+	],
 	"main": "dist/index.js",
+	"module": "dist/index.mjs",
 	"types": "dist/index.d.ts",
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.mts",
+				"default": "./dist/index.mjs"
+			},
+			"require": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			}
+		}
+	},
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"sideEffects": false,
 	"scripts": {
 		"build": "tsup src/index.ts --format cjs,esm --dts"
 	},
 	"dependencies": {
-		"@iconoma/core": "*"
+		"@iconoma-icons/core": "^1.0.0"
 	},
 	"devDependencies": {
 		"tsup": "^8.0.2",

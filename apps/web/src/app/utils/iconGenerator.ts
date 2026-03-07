@@ -1,6 +1,6 @@
-import { createIcon, SeededRandom } from '@iconoma/core';
-import * as collection from '@iconoma/collection';
-import { DEFAULT_COLORS } from '@iconoma/collection';
+import { createIcon, SeededRandom } from '@iconoma-icons/core';
+import * as collection from '@iconoma-icons/collection';
+import { DEFAULT_COLORS } from '@iconoma-icons/collection';
 import type { StyleParameters } from '../types/styleParameters';
 
 export { SeededRandom };
@@ -48,7 +48,7 @@ export function generateSVGString(config: IconConfig, fallbackColors?: string[])
   
   const styleFn = (collection as any)[config.style];
   if (!styleFn) {
-    throw new Error(`Style ${config.style} not found in @iconoma/collection`);
+    throw new Error(`Style ${config.style} not found in @iconoma-icons/collection`);
   }
   
   const icon = createIcon(styleFn, {

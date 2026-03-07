@@ -8,7 +8,7 @@ import { useEffect, useRef } from 'react';
 import { generateIcon } from '../utils/iconGenerator';
 import { StyleParametersPanel } from './StyleParametersPanel';
 import type { StyleParameters } from '../types/styleParameters';
-import { palettes, paletteNames } from '@iconoma/collection';
+import { palettes, paletteNames } from '@iconoma-icons/collection';
 
 interface ControlPanelProps {
   currentShape: 'square' | 'squircle' | 'circle';

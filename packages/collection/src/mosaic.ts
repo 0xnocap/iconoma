@@ -1,4 +1,4 @@
-import type { Style, Options } from '@iconoma/core';
+import type { Style, Options } from '@iconoma-icons/core';
 import type { MosaicParams } from './types';
 import { DEFAULT_PARAMETERS } from './types';
 import { getLuminance, darkenColor, lightenColor, parseColor, hslToRgb } from './utils';

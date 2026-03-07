@@ -6,8 +6,8 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "npm run dev --workspace=@iconoma/web",
+    "dev": "npm run dev --workspace=@iconoma-icons/web",
     "build": "npm run build --workspaces",
-    "build:packages": "npm run build --workspace=@iconoma/core --workspace=@iconoma/collection"
+    "build:packages": "npm run build --workspace=@iconoma-icons/core --workspace=@iconoma-icons/collection"
   }
 }
