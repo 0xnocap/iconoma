@@ -1,8 +1,8 @@
 # Iconoma
 
-**Deterministic SVG icon generator.** Give it a string, get back a unique icon. Same string → same icon, every time. Zero runtime dependencies.
+**Icon Design Reimagined.** Iconoma is a deterministic SVG icon engine. Seed in, icon out — same input, same result, every time. Lightweight by design with zero runtime dependencies.
 
-Perfect for user avatars, wallet identicons, placeholder images, or anywhere you need a unique visual identity from a string.
+Perfect for user avatars, wallet identicons, placeholder images, or anywhere you need a unique visual identity. Pass any unique identifier — a user_id, an email, a wallet address — as a seed, and Iconoma generates a distinct icon on the fly. Pair it with custom color palettes and tunable style parameters to create cohesive icon sets that match your brand.
 
 ## Table of Contents
 
